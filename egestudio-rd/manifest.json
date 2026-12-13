@@ -1,0 +1,717 @@
+[
+{
+"k": "rd:p:/",
+"f": "p/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/contratar/web-con-acompanamiento/",
+"f": "p/contratar/web-con-acompanamiento/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/mentorias/",
+"f": "p/mentorias/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/aprende/",
+"f": "p/aprende/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/guias/",
+"f": "p/guias/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/guias/landing-que-convierte/",
+"f": "p/guias/landing-que-convierte/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/guias/seo-o-sem/",
+"f": "p/guias/seo-o-sem/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/guias/etsy-o-tienda-propia/",
+"f": "p/guias/etsy-o-tienda-propia/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/guias/que-incluye-consultoria-digital/",
+"f": "p/guias/que-incluye-consultoria-digital/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/guias/roas-y-rentabilidad/",
+"f": "p/guias/roas-y-rentabilidad/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/diseno-web-canarias/",
+"f": "p/diseno-web-canarias/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/aviso-legal/",
+"f": "p/aviso-legal/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/recursos/",
+"f": "p/recursos/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/recursos/diseno-web-y-estrategia/",
+"f": "p/recursos/diseno-web-y-estrategia/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/recursos/publicidad-y-analitica/",
+"f": "p/recursos/publicidad-y-analitica/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/recursos/ecommerce/",
+"f": "p/recursos/ecommerce/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/recursos/cuaderno-revision-web/",
+"f": "p/recursos/cuaderno-revision-web/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/recursos/seo/",
+"f": "p/recursos/seo/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/sobre-mi/",
+"f": "p/sobre-mi/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/contacto/",
+"f": "p/contacto/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/tiendas-online/ceramica-y-artesania/",
+"f": "p/tiendas-online/ceramica-y-artesania/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/tiendas-online/joyeria/",
+"f": "p/tiendas-online/joyeria/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/tiendas-online/cosmetica-natural/",
+"f": "p/tiendas-online/cosmetica-natural/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/servicios/",
+"f": "p/servicios/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/servicios/web-ecommerce/",
+"f": "p/servicios/web-ecommerce/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/servicios/web-ecommerce/diseno-tienda-online/",
+"f": "p/servicios/web-ecommerce/diseno-tienda-online/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/servicios/web-ecommerce/landing-pages/",
+"f": "p/servicios/web-ecommerce/landing-pages/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/servicios/web-ecommerce/mejora-tienda-online/",
+"f": "p/servicios/web-ecommerce/mejora-tienda-online/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/servicios/web-ecommerce/diseno-ux-ui/",
+"f": "p/servicios/web-ecommerce/diseno-ux-ui/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/servicios/web-ecommerce/web-de-servicios/",
+"f": "p/servicios/web-ecommerce/web-de-servicios/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/servicios/identidad/",
+"f": "p/servicios/identidad/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/servicios/identidad/branding/",
+"f": "p/servicios/identidad/branding/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/servicios/comunicacion/",
+"f": "p/servicios/comunicacion/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/servicios/comunicacion/seo-shopify/",
+"f": "p/servicios/comunicacion/seo-shopify/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/servicios/comunicacion/estrategia-de-contenidos/",
+"f": "p/servicios/comunicacion/estrategia-de-contenidos/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/servicios/comunicacion/diseno-redes-sociales/",
+"f": "p/servicios/comunicacion/diseno-redes-sociales/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/servicios/comunicacion/google-ads/",
+"f": "p/servicios/comunicacion/google-ads/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/servicios/comunicacion/auditoria-seo/",
+"f": "p/servicios/comunicacion/auditoria-seo/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/servicios/comunicacion/consultoria-seo/",
+"f": "p/servicios/comunicacion/consultoria-seo/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/servicios/comunicacion/meta-ads/",
+"f": "p/servicios/comunicacion/meta-ads/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/servicios/comunicacion/campanas-digitales/",
+"f": "p/servicios/comunicacion/campanas-digitales/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/servicios/comunicacion/seo-local/",
+"f": "p/servicios/comunicacion/seo-local/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/servicios/seo/",
+"f": "p/servicios/seo/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/servicios/seo/woocommerce/",
+"f": "p/servicios/seo/woocommerce/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/servicios/seo/migracion-web/",
+"f": "p/servicios/seo/migracion-web/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/servicios/seo/prestashop/",
+"f": "p/servicios/seo/prestashop/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/servicios/seo/arquitectura-web/",
+"f": "p/servicios/seo/arquitectura-web/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/servicios/seo/por-cms/",
+"f": "p/servicios/seo/por-cms/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/servicios/seo/wordpress/",
+"f": "p/servicios/seo/wordpress/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/servicios/seo/magento/",
+"f": "p/servicios/seo/magento/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/servicios/estrategia/",
+"f": "p/servicios/estrategia/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/servicios/estrategia/consultoria-diseno/",
+"f": "p/servicios/estrategia/consultoria-diseno/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/servicios/estrategia/consultoria-web/",
+"f": "p/servicios/estrategia/consultoria-web/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/servicios/estrategia/herramientas-digitales/",
+"f": "p/servicios/estrategia/herramientas-digitales/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/servicios/estrategia/segmentacion-publicos/",
+"f": "p/servicios/estrategia/segmentacion-publicos/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/servicios/estrategia/implantacion-ia/",
+"f": "p/servicios/estrategia/implantacion-ia/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/servicios/estrategia/analitica-roas/",
+"f": "p/servicios/estrategia/analitica-roas/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/servicios/estrategia/consultoria-ecommerce/",
+"f": "p/servicios/estrategia/consultoria-ecommerce/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/servicios/estrategia/customer-journey/",
+"f": "p/servicios/estrategia/customer-journey/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/servicios/publicidad-digital/",
+"f": "p/servicios/publicidad-digital/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/como-empezar/",
+"f": "p/como-empezar/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/resultados/",
+"f": "p/resultados/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/resultados/campanas-ecommerce/",
+"f": "p/resultados/campanas-ecommerce/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/resultados/seo-catalogo/",
+"f": "p/resultados/seo-catalogo/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/proyectos/",
+"f": "p/proyectos/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/proyectos/opticalh/",
+"f": "p/proyectos/opticalh/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/proyectos/optica-herradores/",
+"f": "p/proyectos/optica-herradores/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/proyectos/maria-betancor-studio/",
+"f": "p/proyectos/maria-betancor-studio/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/proyectos/motricraft/",
+"f": "p/proyectos/motricraft/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/formacion/",
+"f": "p/formacion/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/diseno-web-tenerife/",
+"f": "p/diseno-web-tenerife/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/diseno-web-tenerife/shopify/",
+"f": "p/diseno-web-tenerife/shopify/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/diseno-web-tenerife/tienda-online/",
+"f": "p/diseno-web-tenerife/tienda-online/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/diseno-web-tenerife/puerto-de-la-cruz/",
+"f": "p/diseno-web-tenerife/puerto-de-la-cruz/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/ideas/",
+"f": "p/ideas/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/ideas/google-ads-o-meta-ads/",
+"f": "p/ideas/google-ads-o-meta-ads/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/ideas/cuanto-cuesta-pagina-web-empresa/",
+"f": "p/ideas/cuanto-cuesta-pagina-web-empresa/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/ideas/google-muestra-otro-titulo/",
+"f": "p/ideas/google-muestra-otro-titulo/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/ideas/como-aparecer-en-google-maps/",
+"f": "p/ideas/como-aparecer-en-google-maps/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/ideas/elegir-plataforma/",
+"f": "p/ideas/elegir-plataforma/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/ideas/que-paginas-necesita-web-servicios/",
+"f": "p/ideas/que-paginas-necesita-web-servicios/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/ideas/compras-duplicadas-ga4/",
+"f": "p/ideas/compras-duplicadas-ga4/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/ideas/registrar-negocio-chatgpt-espana/",
+"f": "p/ideas/registrar-negocio-chatgpt-espana/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/ideas/como-aparecer-chatgpt-google-ia/",
+"f": "p/ideas/como-aparecer-chatgpt-google-ia/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/ideas/revisar-antes-redisenar/",
+"f": "p/ideas/revisar-antes-redisenar/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/ideas/que-incluye-identidad-corporativa/",
+"f": "p/ideas/que-incluye-identidad-corporativa/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/ideas/identidad-coherente/",
+"f": "p/ideas/identidad-coherente/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/ideas/plazos-envio-recogida-tienda-online/",
+"f": "p/ideas/plazos-envio-recogida-tienda-online/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/ideas/cuanto-cuesta-crear-tienda-online/",
+"f": "p/ideas/cuanto-cuesta-crear-tienda-online/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/ideas/web-nueva-no-aparece-en-google/",
+"f": "p/ideas/web-nueva-no-aparece-en-google/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/ideas/brief-mejora-ecommerce/",
+"f": "p/ideas/brief-mejora-ecommerce/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/ideas/ask-maps-negocios-espana/",
+"f": "p/ideas/ask-maps-negocios-espana/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/ideas/que-incluye-auditoria-seo-pymes/",
+"f": "p/ideas/que-incluye-auditoria-seo-pymes/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/ideas/consultoria-o-proyecto/",
+"f": "p/ideas/consultoria-o-proyecto/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/ideas/contenidos-con-direccion/",
+"f": "p/ideas/contenidos-con-direccion/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/ideas/calendario-editorial-con-fuentes/",
+"f": "p/ideas/calendario-editorial-con-fuentes/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/ideas/preparar-shopify-black-friday/",
+"f": "p/ideas/preparar-shopify-black-friday/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/ideas/shopify-visitas-sin-ventas/",
+"f": "p/ideas/shopify-visitas-sin-ventas/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/ideas/como-medir-consultas-web/",
+"f": "p/ideas/como-medir-consultas-web/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/ideas/comprobar-negocio-google-ia/",
+"f": "p/ideas/comprobar-negocio-google-ia/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/ideas/catalogo-whatsapp-o-tienda-online/",
+"f": "p/ideas/catalogo-whatsapp-o-tienda-online/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/ideas/mi-web-va-lenta-en-el-movil/",
+"f": "p/ideas/mi-web-va-lenta-en-el-movil/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/ideas/migrar-tienda-a-shopify/",
+"f": "p/ideas/migrar-tienda-a-shopify/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/ideas/rentabilidad-tienda-online/",
+"f": "p/ideas/rentabilidad-tienda-online/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/ideas/customer-journey/",
+"f": "p/ideas/customer-journey/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/soluciones/",
+"f": "p/soluciones/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/soluciones/visibilidad-seo/",
+"f": "p/soluciones/visibilidad-seo/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/soluciones/mejorar-roas/",
+"f": "p/soluciones/mejorar-roas/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/soluciones/captacion-de-clientes/",
+"f": "p/soluciones/captacion-de-clientes/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/soluciones/lanzar-oferta/",
+"f": "p/soluciones/lanzar-oferta/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/soluciones/automatizacion-ia/",
+"f": "p/soluciones/automatizacion-ia/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/soluciones/crecimiento-ecommerce/",
+"f": "p/soluciones/crecimiento-ecommerce/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/herramientas/calculadora-roas/",
+"f": "p/herramientas/calculadora-roas/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/colaboracion/",
+"f": "p/colaboracion/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/tarifas/",
+"f": "p/tarifas/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/disenador-shopify/",
+"f": "p/disenador-shopify/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/privacidad/",
+"f": "p/privacidad/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/tienda-online-artistas/",
+"f": "p/tienda-online-artistas/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/metodo/",
+"f": "p/metodo/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/proyectos-tipo/",
+"f": "p/proyectos-tipo/index.html",
+"b": 0
+},
+{
+"k": "rd:a:assets/eg.css",
+"f": "a/assets/eg.css",
+"b": 0
+},
+{
+"k": "rd:a:assets/eg.js",
+"f": "a/assets/eg.js",
+"b": 0
+},
+{
+"k": "rd:a:f/hg.woff2",
+"f": "a/f/hg.woff2",
+"b": 1
+},
+{
+"k": "rd:a:img/bar-d-collection.webp",
+"f": "a/img/bar-d-collection.webp",
+"b": 1
+},
+{
+"k": "rd:a:img/eduardo.webp",
+"f": "a/img/eduardo.webp",
+"b": 1
+},
+{
+"k": "rd:a:img/mal-d-collection.webp",
+"f": "a/img/mal-d-collection.webp",
+"b": 1
+},
+{
+"k": "rd:a:img/maria-col-d.webp",
+"f": "a/img/maria-col-d.webp",
+"b": 1
+},
+{
+"k": "rd:a:img/maria-col-m.webp",
+"f": "a/img/maria-col-m.webp",
+"b": 1
+},
+{
+"k": "rd:a:img/maria-d.webp",
+"f": "a/img/maria-d.webp",
+"b": 1
+},
+{
+"k": "rd:a:img/maria-m.webp",
+"f": "a/img/maria-m.webp",
+"b": 1
+},
+{
+"k": "rd:a:img/maria-prod-d.webp",
+"f": "a/img/maria-prod-d.webp",
+"b": 1
+},
+{
+"k": "rd:a:img/maria-prod-m.webp",
+"f": "a/img/maria-prod-m.webp",
+"b": 1
+},
+{
+"k": "rd:a:img/motri-d.webp",
+"f": "a/img/motri-d.webp",
+"b": 1
+},
+{
+"k": "rd:a:img/motri-m.webp",
+"f": "a/img/motri-m.webp",
+"b": 1
+},
+{
+"k": "rd:a:img/motri-prod-d.webp",
+"f": "a/img/motri-prod-d.webp",
+"b": 1
+},
+{
+"k": "rd:a:img/motri-prod-m.webp",
+"f": "a/img/motri-prod-m.webp",
+"b": 1
+},
+{
+"k": "rd:a:img/optical-col-d.webp",
+"f": "a/img/optical-col-d.webp",
+"b": 1
+},
+{
+"k": "rd:a:img/optical-col-m.webp",
+"f": "a/img/optical-col-m.webp",
+"b": 1
+},
+{
+"k": "rd:a:img/optical-d.webp",
+"f": "a/img/optical-d.webp",
+"b": 1
+},
+{
+"k": "rd:a:img/optical-m.webp",
+"f": "a/img/optical-m.webp",
+"b": 1
+},
+{
+"k": "rd:a:img/optical-prod-d.webp",
+"f": "a/img/optical-prod-d.webp",
+"b": 1
+},
+{
+"k": "rd:a:img/optical-prod-m.webp",
+"f": "a/img/optical-prod-m.webp",
+"b": 1
+},
+{
+"k": "rd:a:img/sal-d-collection.webp",
+"f": "a/img/sal-d-collection.webp",
+"b": 1
+}
+]
