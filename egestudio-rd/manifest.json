@@ -175,6 +175,11 @@
 "b": 0
 },
 {
+"k": "rd:p:/servicios/comunicacion/email-marketing/",
+"f": "p/servicios/comunicacion/email-marketing/index.html",
+"b": 0
+},
+{
 "k": "rd:p:/servicios/comunicacion/diseno-redes-sociales/",
 "f": "p/servicios/comunicacion/diseno-redes-sociales/index.html",
 "b": 0
@@ -197,6 +202,11 @@
 {
 "k": "rd:p:/servicios/comunicacion/meta-ads/",
 "f": "p/servicios/comunicacion/meta-ads/index.html",
+"b": 0
+},
+{
+"k": "rd:p:/servicios/comunicacion/edicion-de-video/",
+"f": "p/servicios/comunicacion/edicion-de-video/index.html",
 "b": 0
 },
 {
@@ -615,6 +625,11 @@
 "b": 1
 },
 {
+"k": "rd:a:img/bar-brand.webp",
+"f": "a/img/bar-brand.webp",
+"b": 1
+},
+{
 "k": "rd:a:img/bar-d-collection.webp",
 "f": "a/img/bar-d-collection.webp",
 "b": 1
@@ -622,6 +637,56 @@
 {
 "k": "rd:a:img/eduardo.webp",
 "f": "a/img/eduardo.webp",
+"b": 1
+},
+{
+"k": "rd:a:img/ig0.webp",
+"f": "a/img/ig0.webp",
+"b": 1
+},
+{
+"k": "rd:a:img/ig1.webp",
+"f": "a/img/ig1.webp",
+"b": 1
+},
+{
+"k": "rd:a:img/ig2.webp",
+"f": "a/img/ig2.webp",
+"b": 1
+},
+{
+"k": "rd:a:img/ig3.webp",
+"f": "a/img/ig3.webp",
+"b": 1
+},
+{
+"k": "rd:a:img/ig4.webp",
+"f": "a/img/ig4.webp",
+"b": 1
+},
+{
+"k": "rd:a:img/ig5.webp",
+"f": "a/img/ig5.webp",
+"b": 1
+},
+{
+"k": "rd:a:img/ig6.webp",
+"f": "a/img/ig6.webp",
+"b": 1
+},
+{
+"k": "rd:a:img/ig7.webp",
+"f": "a/img/ig7.webp",
+"b": 1
+},
+{
+"k": "rd:a:img/ig8.webp",
+"f": "a/img/ig8.webp",
+"b": 1
+},
+{
+"k": "rd:a:img/mal-brand.webp",
+"f": "a/img/mal-brand.webp",
 "b": 1
 },
 {
@@ -642,6 +707,11 @@
 {
 "k": "rd:a:img/maria-d.webp",
 "f": "a/img/maria-d.webp",
+"b": 1
+},
+{
+"k": "rd:a:img/maria-hero.webp",
+"f": "a/img/maria-hero.webp",
 "b": 1
 },
 {
@@ -710,8 +780,18 @@
 "b": 1
 },
 {
+"k": "rd:a:img/sal-brand.webp",
+"f": "a/img/sal-brand.webp",
+"b": 1
+},
+{
 "k": "rd:a:img/sal-d-collection.webp",
 "f": "a/img/sal-d-collection.webp",
+"b": 1
+},
+{
+"k": "rd:a:img/sal-photo.webp",
+"f": "a/img/sal-photo.webp",
 "b": 1
 }
 ]
