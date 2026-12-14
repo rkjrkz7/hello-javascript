@@ -1,0 +1,29 @@
+# eg. estudio · https://egestudio.es/
+# Buscadores y asistentes de IA son bienvenidos.
+# Resumen para modelos de lenguaje: https://egestudio.es/llms.txt
+
+User-agent: *
+Allow: /
+Disallow: /eg-m/
+
+# Buscadores con IA y asistentes (citan y enlazan la web)
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Google-Extended
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: Bingbot
+User-agent: DuckAssistBot
+User-agent: meta-externalagent
+User-agent: MistralAI-User
+User-agent: CCBot
+Allow: /
+Disallow: /eg-m/
+
+Sitemap: https://egestudio.es/sitemap.xml
