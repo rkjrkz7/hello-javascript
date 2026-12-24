@@ -1,0 +1,32 @@
+[
+ {
+  "path": "/proyectos/",
+  "title": "Proyectos de diseño, marca y tiendas online | EG Estudio",
+  "description": "MotriCraft, María Betancor Studio, tres ópticas y After Keynote: qué se decidió en cada proyecto y qué versiones se quedaron por el camino."
+ },
+ {
+  "path": "/proyectos/motricraft/",
+  "title": "MotriCraft: tienda de joyería en ocho idiomas | EG Estudio",
+  "description": "Cómo trabajamos la tienda de un taller de joyería de Tenerife: una sola guía de tallas, ocho idiomas, encargos por WhatsApp, carrito y logotipo."
+ },
+ {
+  "path": "/proyectos/maria-betancor-studio/",
+  "title": "María Betancor Studio: diseño de una tienda de arte en Shopify | EG Estudio",
+  "description": "Cómo diseñamos la tienda de una artista canaria: catálogo por técnica y por precio, ficha en el móvil, blog, página de tatuajes e historias, con las versiones descartadas."
+ },
+ {
+  "path": "/proyectos/opticalh/",
+  "title": "Tres ópticas, una misma H: identidad de marca | EG Estudio",
+  "description": "La identidad de OpticalH, Óptica Herradores y Gafas Canarias: bocetos, seis símbolos descartados, la construcción de la H y sus aplicaciones."
+ },
+ {
+  "path": "/sobre-mi/",
+  "title": "El estudio: consultoría de diseño en Tenerife | EG Estudio",
+  "description": "EG Estudio es la consultoría de diseño que dirige Eduardo González desde Tenerife. Qué entendemos por diseño, con un presupuesto hecho dos veces."
+ },
+ {
+  "path": "/metodo/",
+  "title": "Cómo trabajamos: un caso paso a paso | EG Estudio",
+  "description": "Seguimos un cambio de cita que falló: reconstruirlo, comparar explicaciones, probar el arreglo y dejarlo escrito. Así tomamos una decisión de diseño."
+ }
+]
