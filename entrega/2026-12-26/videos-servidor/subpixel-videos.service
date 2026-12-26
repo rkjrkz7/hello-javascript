@@ -10,6 +10,7 @@ Group=www-data
 UMask=0022
 ExecStart=/usr/bin/python3 -IB /usr/local/lib/subpixel-videos.py /run/subpixel-videos
 BindPaths=/opt/subpixel/releases/eg-novedades/actualidad:/run/subpixel-videos
+ReadWritePaths=/run/subpixel-videos
 ProtectSystem=strict
 ProtectHome=true
 PrivateTmp=true

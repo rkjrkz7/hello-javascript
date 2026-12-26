@@ -25,9 +25,10 @@ def guarda(p,d):
     os.chmod(t,0o644);os.replace(t,p)
 def lista(tipo):
     r=ET.fromstring(baja('https://www.youtube.com/feeds/videos.xml?playlist_id='+LISTAS[tipo]))
-    for e in r.findall('a:entry',NS):
-        i,t,f=(e.findtext(x,'',NS) for x in('y:videoId','a:title','a:published'))
-        if ID.match(i) and t and not PODCAST.match(t):yield{'id':i,'kind':tipo,'title':t.strip(),'date':f[:19]+'Z'}
+    v=[{'id':i,'kind':tipo,'title':t.strip(),'date':f[:19]+'Z'} for i,t,f in
+       ([e.findtext(x,'',NS) for x in('y:videoId','a:title','a:published')] for e in r.findall('a:entry',NS)) if ID.match(i) and t and f]
+    if not v:raise ValueError('lista vacía')
+    return min(x['date'] for x in v),[x for x in v if not PODCAST.match(x['title'])]
 def imagen(sal,i):
     for u in(f'https://i.ytimg.com/vi_webp/{i}/maxresdefault.webp',f'https://i.ytimg.com/vi_webp/{i}/hqdefault.webp'):
         try:d=baja(u)
@@ -43,7 +44,10 @@ def main(sal):
     todos=dict(antes);bien=0
     for tipo in LISTAS:
         try:
-            for v in lista(tipo):todos[v['id']]={**antes.get(v['id'],{}),**v}
+            desde,hay=lista(tipo)
+            # Lo que YouTube ya no enseña, siendo de las fechas que cubre la lista, se ha retirado: fuera.
+            for i in [i for i,v in todos.items() if v['kind']==tipo and v['date']>=desde and i not in {x['id'] for x in hay}]:todos.pop(i)
+            for v in hay:todos[v['id']]={**antes.get(v['id'],{}),**v}
             bien+=1
         except Exception as e:print('aviso:',tipo,e,file=sys.stderr)
     if not bien:return 1
