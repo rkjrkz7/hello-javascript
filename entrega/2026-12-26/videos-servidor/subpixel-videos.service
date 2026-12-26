@@ -1,0 +1,21 @@
+[Unit]
+Description=Lista de videos de YouTube para la web
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=www-data
+Group=www-data
+UMask=0022
+ExecStart=/usr/bin/python3 -IB /usr/local/lib/subpixel-videos.py /run/subpixel-videos
+BindPaths=/opt/subpixel/releases/eg-novedades/actualidad:/run/subpixel-videos
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+NoNewPrivileges=true
+CapabilityBoundingSet=
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+MemoryMax=150M
+TimeoutStartSec=300
