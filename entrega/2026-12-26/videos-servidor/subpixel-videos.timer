@@ -1,0 +1,9 @@
+[Unit]
+Description=Mira cada media hora si hay videos nuevos
+
+[Timer]
+OnCalendar=*-*-* *:12,42:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target
